@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Valentine ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f7e1dc;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        img {
+            width: 220px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #b22222;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 10px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .yes {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .no {
+            background-color: #e74c3c;
+            color: white;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- TU możesz wstawić swój obrazek -->
+    <img src="jaity.png">
+
+    <h1>Will you be my Valentine? ❤️</h1>
+
+    <button class="yes" onclick="yesClick()">Yes</button>
+    <button class="no" onmouseover="moveNo()">No</button>
+</div>
+
+<script>
+    function yesClick() {
+        alert("To mi sie podoba! 💖🥰");
+    }
+
+    function moveNo() {
+        const btn = document.querySelector('.no');
+        const x = Math.random() * 200 - 100;
+        const y = Math.random() * 200 - 100;
+        btn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+</script>
+
+</body>
+</html>
